@@ -13,3 +13,6 @@ Digite o CEP no campo (com ou sem o hífen)
 Clique em "Buscar CEP" ou pressione Enter
 O sistema verifica se o CEP pertence a São Paulo
 Exibe informações como logradouro, bairro, cidade e estado
+
+
+<img width="920" height="843" alt="CEP do municipio de SP" src="https://github.com/user-attachments/assets/476afabb-fa88-4b95-b6ac-81057179252c" />
